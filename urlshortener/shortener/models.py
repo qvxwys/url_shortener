@@ -1,8 +1,9 @@
 from django.db import models
 
-from .constants import (MAX_ORIGINAL_URL_LENGHT,
+from .constants import (DEFAULT_USAGE_COUNT,
+                        MAX_ORIGINAL_URL_LENGHT,
                         MAX_SLUG_LENGHT,
-                        DEFAULT_USAGE_COUNT)
+                        )
 
 
 class ShortURL(models.Model):
